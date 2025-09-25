@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    color: #1e293b;
+    background-color: #f1f5f9;
+}
+
+body{
+    padding: 2rem;
+}
+
+.container, .start-game-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.title{
+    font-size: 3rem;
+    font-weight: 900;
+    color: #0f172a;
+}
+
+.players{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    > input{
+        padding: 1rem 1.5rem;
+        border: 2px solid #94a3b8;
+        border-radius: 0.5rem;
+        transition: all 0.3s ease-in-out;
+        font-size: 1.5rem;
+        font-weight: 600;
+        text-align: center;
+    }
+}
+
+button{
+    padding: 1rem 1.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: #1e293b;
+    color: #e2e8f0;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+#gameBoardContainer {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+#board{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: 1px solid #94a3b8;
+}
+
+.cell{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 6rem;
+  height: 6rem;
+  color: #1e293b;
+  background-color: #e2e8f0;
+  font-size: 2rem;
+  font-weight: 600;
+  border: 1px solid #1e293b;
+  cursor: pointer;
+}
+
+#gameOverContainer {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
